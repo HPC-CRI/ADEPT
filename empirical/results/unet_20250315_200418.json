@@ -1,0 +1,43 @@
+{
+  "model": "unet",
+  "model_size": null,
+  "total_time_seconds": 10.079891204833984,
+  "avg_batch_time": NaN,
+  "std_batch_time": NaN,
+  "batch_times": [],
+  "metrics": {},
+  "gpu_stats": [
+    {
+      "timestamp": 1742065448.5183935,
+      "memory_allocated": [
+        0.6660923957824707
+      ],
+      "memory_reserved": [
+        1.01953125
+      ],
+      "utilization": []
+    },
+    {
+      "timestamp": 1742065458.5983064,
+      "memory_allocated": [
+        0.6973423957824707
+      ],
+      "memory_reserved": [
+        2.830078125
+      ],
+      "utilization": []
+    }
+  ],
+  "config": {
+    "max_epochs": 3,
+    "device": 0,
+    "num_gpus": 4,
+    "mixed_precision": true,
+    "log_interval": 10,
+    "save_checkpoints": false,
+    "dataset": "oxford_pets",
+    "img_size": 256,
+    "batch_size": 32
+  },
+  "timestamp": "20250315_200418"
+}
